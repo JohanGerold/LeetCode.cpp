@@ -40,6 +40,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0240-search-a-2d-matrix-ii](https://github.com/JohanGerold/LeetCode.cpp/tree/master/0240-search-a-2d-matrix-ii) |
 | [0268-missing-number](https://github.com/JohanGerold/LeetCode.cpp/tree/master/0268-missing-number) |
 | [0704-binary-search](https://github.com/JohanGerold/LeetCode.cpp/tree/master/0704-binary-search) |
+| [1672-richest-customer-wealth](https://github.com/JohanGerold/LeetCode.cpp/tree/master/1672-richest-customer-wealth) |
 ## Hash Table
 |  |
 | ------- |
@@ -75,6 +76,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0054-spiral-matrix](https://github.com/JohanGerold/LeetCode.cpp/tree/master/0054-spiral-matrix) |
 | [0240-search-a-2d-matrix-ii](https://github.com/JohanGerold/LeetCode.cpp/tree/master/0240-search-a-2d-matrix-ii) |
+| [1672-richest-customer-wealth](https://github.com/JohanGerold/LeetCode.cpp/tree/master/1672-richest-customer-wealth) |
 ## Binary Search
 |  |
 | ------- |
