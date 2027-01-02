@@ -1,65 +1,42 @@
 class Solution {
 public:
     vector<int> spiralOrder(vector<vector<int>>& matrix) {
-        int row = matrix.size();
-        int col = matrix[0].size();
-        int total = row * col;
+        int n = matrix.size();
+        int m = matrix[0].size();
+        vector<int> ans;
 
-        int top = 0;
-        int bottom = row - 1;
-        int left = 0;
-        int right = col - 1;
+        int srow = 0, scol = 0;
+        int erow = n - 1, ecol = m - 1;
 
-        int elements = 0;
-        vector<int> answer;
-
-        while (elements < total) {
-
-            // TOP →
-            for (int i = left; i <= right; i++) {
-                answer.push_back(matrix[top][i]);
-                elements++;
-            }
-            top++;
-
-            if (elements == total) {
-                break;
+        while (srow <= erow && scol <= ecol) {
+            // top
+            for (int j = scol; j <= ecol; j++) {
+                ans.push_back(matrix[srow][j]);
             }
 
-            // RIGHT ↓
-            for (int i = top; i <= bottom; i++) {
-                answer.push_back(matrix[i][right]);
-                elements++;
-            }
-            right--;
-
-            if (elements == total) {
-                break;
+            // right
+            for (int i = srow + 1; i <= erow; i++) {
+                ans.push_back(matrix[i][ecol]);
             }
 
-            // BOTTOM ←
-            for (int i = right; i >= left; i--) {
-                answer.push_back(matrix[bottom][i]);
-                elements++;
-            }
-            bottom--;
-
-            if (elements == total) {
-                break;
+            // bottom
+            if (srow < erow) {
+                for (int j = ecol - 1; j >= scol; j--) {
+                    ans.push_back(matrix[erow][j]);
+                }
             }
 
-            // LEFT ↑
-            for (int i = bottom; i >= top; i--) {
-                answer.push_back(matrix[i][left]);
-                elements++;
+            // left
+            if (scol < ecol) {
+                for (int i = erow - 1; i >= srow + 1; i--) {
+                    ans.push_back(matrix[i][scol]);
+                }
             }
-            left++;
 
-            if (elements == total) {
-                break;
-            }
+            srow++; scol++;
+            erow--; ecol--;
         }
 
-        return answer;
+        return ans;
     }
 };
